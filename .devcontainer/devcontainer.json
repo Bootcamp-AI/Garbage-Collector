@@ -1,0 +1,11 @@
+{
+    "name": "BootcampAI Env C++ Codespace",    
+    "image": "mcr.microsoft.com/devcontainers/cpp:latest",
+    
+    "settings": {
+        "code-runner.runInTerminal": true
+    },
+    "postCreateCommand": "chmod +x make",
+
+    "remoteUser": "vscode"
+}
